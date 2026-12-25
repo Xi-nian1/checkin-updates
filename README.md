@@ -4,6 +4,8 @@
 
 **[下载最新版 APK](https://github.com/Xi-nian1/checkin-updates/releases/latest)**　·　[首次设置](#首次设置)　·　[定时没运行怎么办](#定时没运行怎么办)
 
+本 Android 版改编自 NianBroken 的开源项目 **[XiXunYunAuto ↗](https://github.com/NianBroken/XiXunYunAuto)**。原项目采用 Apache License 2.0，感谢原作者的工作。
+
 适用于 **Android 8.0 及以上**。安装后桌面显示「习讯签到」。本工具与习讯云官方无隶属关系。请在本人实际到岗且学校和实习单位允许的情况下使用。
 
 ## 可以做什么
