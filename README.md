@@ -1,12 +1,14 @@
 # 习讯云签到助手 · 非官方 Android 改编版
 
-**改编自 [NianBroken/XiXunYunAuto](https://github.com/NianBroken/XiXunYunAuto)**。原作者为 NianBroken，Android 改编版由 Xi-nian1 独立发布。
+本应用是 XiXunYunAuto 的非官方 Android 改编版。
 
-> **本改编版更新地址 · 下载最新版 APK**
+> **原项目 · NianBroken**　项目主页<br>
+> <https://github.com/NianBroken/XiXunYunAuto>
 >
+> **改编版 · Xi-nian1**　更新地址<br>
 > <https://github.com/Xi-nian1/checkin-updates/releases/latest>
->
-> 收藏这个网址即可获取后续版本。从 1.0.25 起，在「今日」点「改编版 · 更新」或右上角的 ⓘ，即可查看或复制地址。
+
+从 1.0.26 起，在「今日」点「项目与更新」或右上角的 ⓘ，即可分别打开或复制这两个地址。改编版更新地址始终指向最新发布的 Android 安装包页面。
 
 [首次设置](#首次设置)　·　[定时没运行怎么办](#定时没运行怎么办)　·　[全部版本](https://github.com/Xi-nian1/checkin-updates/releases)
 
