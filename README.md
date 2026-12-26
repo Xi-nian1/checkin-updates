@@ -1,12 +1,18 @@
-# 习讯云签到助手 · Android 非官方版
+# 习讯云签到助手 · 非官方 Android 改编版
 
-「习讯签到助手」面向使用**习讯云**进行实习考勤的学生。登录本人的习讯云账号后，可以查今天有没有签到、核对实习地点、手动确认签到，也可以按排班设置定时签到。
+**改编自 [NianBroken/XiXunYunAuto](https://github.com/NianBroken/XiXunYunAuto)**。原作者为 NianBroken，Android 改编版由 Xi-nian1 独立发布。
 
-**[下载最新版 APK](https://github.com/Xi-nian1/checkin-updates/releases/latest)**　·　[首次设置](#首次设置)　·　[定时没运行怎么办](#定时没运行怎么办)
+> **本改编版更新地址 · 下载最新版 APK**
+>
+> <https://github.com/Xi-nian1/checkin-updates/releases/latest>
+>
+> 收藏这个网址即可获取后续版本。从 1.0.25 起，在「今日」点「改编版 · 更新」或右上角的 ⓘ，即可查看或复制地址。
 
-本 Android 版改编自 NianBroken 的开源项目 **[XiXunYunAuto ↗](https://github.com/NianBroken/XiXunYunAuto)**。原项目采用 Apache License 2.0，感谢原作者的工作。
+[首次设置](#首次设置)　·　[定时没运行怎么办](#定时没运行怎么办)　·　[全部版本](https://github.com/Xi-nian1/checkin-updates/releases)
 
-适用于 **Android 8.0 及以上**。安装后桌面显示「习讯签到」。本工具与习讯云官方无隶属关系。请在本人实际到岗且学校和实习单位允许的情况下使用。
+感谢原作者以 Apache License 2.0 开源原项目。我们把习讯云登录、签到和记录查询移植到 Android，增加了手机界面、本机定时任务和应用内更新。使用**习讯云**进行实习考勤的同学可在手机上核对地点、手动签到或按排班设置定时签到。
+
+适用于 **Android 8.0 及以上**。安装后桌面显示「习讯签到」。本改编版与习讯云官方及原作者无隶属关系。请在本人实际到岗且学校和实习单位允许的情况下使用。
 
 ## 可以做什么
 
